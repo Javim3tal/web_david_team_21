@@ -2,7 +2,7 @@
 
 Maqueta navegable de la web oficial de David #21 Racing: campaña de financiación **Corre con David #21**, club de fans **Team 21** y panel de gestión.
 
-**Ver la maqueta:** https://javim3tal.github.io/web_david_team_21/
+**Ver la maqueta:** https://david21motogp.github.io/web_david_team_21/
 
 ## Qué es
 - Sitio estático (HTML + CSS + JS, sin dependencias) con rutas `#/…`, compatible con GitHub Pages.
